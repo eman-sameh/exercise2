@@ -11,6 +11,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0041-first-missing-positive](https://github.com/eman-sameh/exercise2/tree/main/0041-first-missing-positive/) | Hard |
 | [0628-maximum-product-of-three-numbers](https://github.com/eman-sameh/exercise2/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0819-most-common-word](https://github.com/eman-sameh/exercise2/tree/main/0819-most-common-word/) | Easy |
 ## Math
@@ -31,6 +32,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0041-first-missing-positive](https://github.com/eman-sameh/exercise2/tree/main/0041-first-missing-positive/) | Hard |
 | [0819-most-common-word](https://github.com/eman-sameh/exercise2/tree/main/0819-most-common-word/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
