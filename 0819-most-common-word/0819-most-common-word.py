@@ -4,9 +4,7 @@ class Solution(object):
         for c in "!?',;.":
             paragraph = paragraph.replace(c, " ")
 
-        paragraph = paragraph.lower().split(" ")
-
-        counts = Counter(paragraph).most_common()
+        counts = Counter(paragraph.lower().split(" ")).most_common()
 
         for key, _ in counts:
             if (key not in banned) and (key != ""):
