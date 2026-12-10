@@ -7,5 +7,5 @@ class Solution(object):
         if smlst_pstve :
             return min(smlst_pstve)
         else:
-            return max(nums) + 1
+            return len(nums) + 1
         
