@@ -14,9 +14,14 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0050-powx-n](https://github.com/eman-sameh/exercise2/tree/main/0050-powx-n/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/eman-sameh/exercise2/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/eman-sameh/exercise2/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0050-powx-n](https://github.com/eman-sameh/exercise2/tree/main/0050-powx-n/) | Medium |
 <!---LeetCode Topics End-->
