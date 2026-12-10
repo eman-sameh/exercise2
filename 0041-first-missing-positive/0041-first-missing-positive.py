@@ -1,11 +1,7 @@
 class Solution(object):
     def firstMissingPositive(self, nums):
-        if 1 not in nums:
-            return 1
-        
-        smlst_pstve = set(range(max(min(nums), 0), len(nums)+1)) - set(nums) - {0}
-        if smlst_pstve :
-            return min(smlst_pstve)
-        else:
-            return len(nums) + 1
+        nums = set(nums)
+        for i in range(1, len(nums) + 2):
+            if i not in nums:
+                return i
         
