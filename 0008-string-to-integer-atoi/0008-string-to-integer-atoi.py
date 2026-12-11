@@ -1,26 +1,20 @@
 class Solution(object):
     def myAtoi(self, s):
-        if (not s) or s[0] not in " +-0123456789":
+        s = s.lstrip()
+
+        if not s:
             return 0
 
-        s = s.strip()
+        sign = -1 if s[0] == "-" else 1
+        if s[0] in "+-":
+            s = s[1:]
 
         num = 0
-        if s.startswith("-") or s.startswith("+"):
-            for c in s[1:]:
-                if c in "0123456789":
-                    num = (num * 10) + (ord(c) % 48)
-                else:
-                    break
-        else:
-            for c in s:
-                if c in "0123456789":
-                    num = (num * 10) + (ord(c) % 48)
-                else:
-                    break
+        for c in s:
+            if c.isdigit():
+                num = (num * 10) + (ord(c) % 48)
+            else:
+                break
 
-        if s.startswith("-"):
-            return max(-num, (-2 ** 31))
-
-        else:
-            return min(num, ((2 ** 31) - 1))
+        num *= sign
+        return max(-2**31, min(num, 2**31 - 1))
