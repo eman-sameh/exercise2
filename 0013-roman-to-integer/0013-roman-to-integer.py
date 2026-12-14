@@ -12,7 +12,7 @@ class Solution:
 
         num = 0
 
-        for i in range(0, len(s) - 1):
+        for i in range(len(s) - 1):
             if dic[s[i]] < dic[s[i+1]]:
                 num -= dic[s[i]]
             else:
