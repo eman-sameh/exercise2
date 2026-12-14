@@ -11,19 +11,11 @@ class Solution:
             }
 
         num = 0
-        out_of_range_flag = False
 
-        for i in range(0, len(s)):
-            if i > (len(s) - 2):
-                out_of_range_flag = True
-
-            if not out_of_range_flag and s[i] == "I" and (s[i+1] == "V" or s[i+1] == "X"):
-                num -= dic[s[i]]
-            elif not out_of_range_flag and s[i] == "X" and (s[i+1] == "L" or s[i+1] == "C"):
-                num -= dic[s[i]]
-            elif not out_of_range_flag and s[i] == "C" and (s[i+1] == "M" or s[i+1] == "D"):
+        for i in range(0, len(s) - 1):
+            if dic[s[i]] < dic[s[i+1]]:
                 num -= dic[s[i]]
             else:
                 num += dic[s[i]]
 
-        return num
+        return (num + dic[s[-1]])
