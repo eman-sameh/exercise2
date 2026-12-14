@@ -7,6 +7,7 @@
 | ------- | ------- |
 | [0006-zigzag-conversion](https://github.com/eman-sameh/exercise2/tree/main/0006-zigzag-conversion/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/eman-sameh/exercise2/tree/main/0008-string-to-integer-atoi/) | Medium |
+| [0013-roman-to-integer](https://github.com/eman-sameh/exercise2/tree/main/0013-roman-to-integer/) | Easy |
 | [0434-number-of-segments-in-a-string](https://github.com/eman-sameh/exercise2/tree/main/0434-number-of-segments-in-a-string/) | Easy |
 | [0819-most-common-word](https://github.com/eman-sameh/exercise2/tree/main/0819-most-common-word/) | Easy |
 ## Array
@@ -18,6 +19,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/eman-sameh/exercise2/tree/main/0013-roman-to-integer/) | Easy |
 | [0050-powx-n](https://github.com/eman-sameh/exercise2/tree/main/0050-powx-n/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/eman-sameh/exercise2/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [2550-count-collisions-of-monkeys-on-a-polygon](https://github.com/eman-sameh/exercise2/tree/main/2550-count-collisions-of-monkeys-on-a-polygon/) | Medium |
@@ -33,6 +35,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/eman-sameh/exercise2/tree/main/0013-roman-to-integer/) | Easy |
 | [0041-first-missing-positive](https://github.com/eman-sameh/exercise2/tree/main/0041-first-missing-positive/) | Hard |
 | [0819-most-common-word](https://github.com/eman-sameh/exercise2/tree/main/0819-most-common-word/) | Easy |
 ## Counting
