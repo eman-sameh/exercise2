@@ -19,6 +19,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0009-palindrome-number](https://github.com/eman-sameh/exercise2/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/eman-sameh/exercise2/tree/main/0013-roman-to-integer/) | Easy |
 | [0050-powx-n](https://github.com/eman-sameh/exercise2/tree/main/0050-powx-n/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/eman-sameh/exercise2/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
