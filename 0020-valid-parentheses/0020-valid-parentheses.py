@@ -1,8 +1,6 @@
-from collections import deque
-
 class Solution:
     def isValid(self, s: str) -> bool:
-        stack = deque()
+        stack = []
         pairs = {")": "(", "]": "[", "}": "{"}
 
         for c in s:
