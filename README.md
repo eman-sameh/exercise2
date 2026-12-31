@@ -97,5 +97,6 @@
 | [0175-combine-two-tables](https://github.com/eman-sameh/exercise2/tree/main/0175-combine-two-tables/) | Easy |
 | [0182-duplicate-emails](https://github.com/eman-sameh/exercise2/tree/main/0182-duplicate-emails/) | Easy |
 | [0183-customers-who-never-order](https://github.com/eman-sameh/exercise2/tree/main/0183-customers-who-never-order/) | Easy |
+| [0197-rising-temperature](https://github.com/eman-sameh/exercise2/tree/main/0197-rising-temperature/) | Easy |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/eman-sameh/exercise2/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 <!---LeetCode Topics End-->
