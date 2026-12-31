@@ -91,4 +91,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/eman-sameh/exercise2/tree/main/0100-same-tree/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0175-combine-two-tables](https://github.com/eman-sameh/exercise2/tree/main/0175-combine-two-tables/) | Easy |
 <!---LeetCode Topics End-->
