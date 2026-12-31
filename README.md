@@ -15,6 +15,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/eman-sameh/exercise2/tree/main/0011-container-with-most-water/) | Medium |
 | [0027-remove-element](https://github.com/eman-sameh/exercise2/tree/main/0027-remove-element/) | Easy |
 | [0041-first-missing-positive](https://github.com/eman-sameh/exercise2/tree/main/0041-first-missing-positive/) | Hard |
 | [0628-maximum-product-of-three-numbers](https://github.com/eman-sameh/exercise2/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -49,6 +50,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/eman-sameh/exercise2/tree/main/0011-container-with-most-water/) | Medium |
 | [0027-remove-element](https://github.com/eman-sameh/exercise2/tree/main/0027-remove-element/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/eman-sameh/exercise2/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 ## String Matching
@@ -102,4 +104,8 @@
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/eman-sameh/exercise2/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 | [1148-article-views-i](https://github.com/eman-sameh/exercise2/tree/main/1148-article-views-i/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/eman-sameh/exercise2/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/eman-sameh/exercise2/tree/main/0011-container-with-most-water/) | Medium |
 <!---LeetCode Topics End-->
