@@ -8,6 +8,7 @@
 | [0006-zigzag-conversion](https://github.com/eman-sameh/exercise2/tree/main/0006-zigzag-conversion/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/eman-sameh/exercise2/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0013-roman-to-integer](https://github.com/eman-sameh/exercise2/tree/main/0013-roman-to-integer/) | Easy |
+| [0020-valid-parentheses](https://github.com/eman-sameh/exercise2/tree/main/0020-valid-parentheses/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/eman-sameh/exercise2/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0434-number-of-segments-in-a-string](https://github.com/eman-sameh/exercise2/tree/main/0434-number-of-segments-in-a-string/) | Easy |
 | [0819-most-common-word](https://github.com/eman-sameh/exercise2/tree/main/0819-most-common-word/) | Easy |
@@ -66,4 +67,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/eman-sameh/exercise2/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/eman-sameh/exercise2/tree/main/0020-valid-parentheses/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/eman-sameh/exercise2/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
